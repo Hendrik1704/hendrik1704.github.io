@@ -1359,5 +1359,25 @@
         "earliest_year": 2026,
         "arxiv_eprint": "2611.27971",
         "abstract": "Bayesian analyses of jet quenching commonly constrain jet--medium interaction parameters using a fixed quark-gluon plasma (QGP) background obtained from a soft-sector calibration. This approach neglects uncertainty in the medium and prevents hard observables from providing additional constraints on its properties. We investigate these effects in Pb--Pb collisions at $\\sqrt{s_{NN}}=2.76$ TeV using sequential Bayesian inference in a reduced three-parameter space. We vary the initial normalization and nucleon width of the medium together with the jet--medium coupling, combining JETSCAPE medium evolution with MATTER+LBT calculations of high-$p_T$ hadron and inclusive-jet suppression. We first constrain all three parameters using the hard observables alone, then incorporate a projected soft-sector posterior through sequential inference. We find that the hard observables are sensitive to the medium properties and reveal substantial correlations with the jet--medium coupling, reflecting their compensating effects on jet quenching. Propagating the soft-sector information shifts the preferred coupling relative to a fixed-medium extraction, with the update driven primarily by hadron-suppression measurements. Despite substantial differences in the medium parameters and coupling favored by hard-observable-only and sequential inference, their suppression predictions remain similar over much of the measured range. These findings highlight the difficulty of distinguishing changes in the QGP medium from changes in microscopic jet--medium interaction strength using inclusive suppression measurements alone."
+    },
+    {
+        "id": 3247313,
+        "url": "https://inspirehep.net/literature/3247313",
+        "title": "IP-Glasma 2.0",
+        "authors": [
+            "M\u00e4ntysaari, Heikki",
+            "Roch, Hendrik",
+            "Schenke, Bj\u00f6rn",
+            "Shen, Chun",
+            "Tribedy, Prithwish",
+            "Venugopalan, Raju",
+            "Zhao, Wenbin"
+        ],
+        "author": "M\u00e4ntysaari, Heikki; Roch, Hendrik; Schenke, Bj\u00f6rn; Shen, Chun; Tribedy, Prithwish; Venugopalan, Raju; Zhao, Wenbin",
+        "earliest_date": "2026-12-22",
+        "date": "December 22, 2026",
+        "earliest_year": 2026,
+        "arxiv_eprint": "2612.37387",
+        "abstract": "We present IP-Glasma, an open-source C++ code that generates event-by-event initial conditions for relativistic collisions of protons and nuclei within the color glass condensate effective theory. The impact-parameter-dependent saturation (IP-Sat) model sets the color-charge densities from fluctuating nucleon positions and sub-nucleonic structure. The Wilson lines of the two colliding nuclei are built on a transverse lattice. They can optionally be evolved toward small Bjorken $x$ with the JIMWLK renormalization group equation, so the energy dependence of the initial state follows from QCD small-$x$ evolution. The code solves for the gluon fields just after the collision and evolves them with the classical Yang-Mills equations. Its output includes the energy-momentum tensor, the energy density and flow velocity used to start relativistic viscous hydrodynamics, spatial eccentricities and gluon spectra. Users can choose the nucleon substructure from a round Gaussian nucleon, fluctuating hot spots, or three hot spots placed on the arms of a Y-shaped string junction. Nuclei can be sampled from deformed Woods-Saxon distributions or taken from nucleon configurations of nuclear-structure models, including ab initio calculations, which makes the code applicable to systems from proton-proton to uranium-uranium collisions. The code runs in parallel with OpenMP and MPI. It checks its input file strictly, and comes with unit tests, continuous integration and full documentation of its inputs and outputs. We describe the physics model, its numerical implementation, and the structure and usage of the code, and we validate it against published results. IP-Glasma is suited both as a standalone tool and as the initial stage of multi-stage simulations and Bayesian analyses of heavy-ion collisions. The code is available at https://github.com/schenke/ipglasma."
     }
 ]
